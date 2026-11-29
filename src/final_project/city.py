@@ -2,12 +2,12 @@ import pandas as pd
 from final_project.place import Place
 from final_project.host import Host
 
-
 class City:
-    def __init__(self, size, area_rates):
+    def __init__(self, size, area_rates, version="v0"):
         self.size = size
         self.area_rates = area_rates
         self.step = 0
+        self.version = version
 
     def initialize(self):
         self.places = []
