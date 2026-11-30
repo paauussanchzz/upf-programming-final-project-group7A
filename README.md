@@ -6,7 +6,7 @@ Final Project for **Programming (21960)** — Universitat Pompeu Fabra (UPF).
 
 - **Pau Sánchez Llopis** (`paauussanchzz`)
 - **Blanca Santos i Trias** (`blancasaa`)
-- **Jana Saguer Amills**
+- **Jana Saguer Amills** (`janasaguer01`)
 - **Bru Raga Derid** (`bruraga`)
 
 ## Repository Structure
@@ -108,8 +108,10 @@ The final presentation is available at `reports/presentation.pdf`.
 
 ## Collaboration and Workflow
 
-The four group members worked collaboratively during in-person sessions at the university library, using a shared computer.
+Our group followed a collaborative development approach similar to mob programming. All four members worked together during in-person sessions at the university library, using a single computer.
 
-All members participated in the development of the simulation, data analysis, interpretation of results, and preparation of the presentation.
+Throughout the project, all members participated in discussing implementation decisions, designing algorithms, solving programming problems, analysing data, interpreting results, and preparing the final presentation.
 
-Since we used Pau's computer and GitHub account to implement and upload our work, the existing commit history primarily reflects a single GitHub account rather than the collaborative nature of the project.
+Rather than dividing the project into individual tasks, we developed both parts collectively.
+
+Since we used Pau's computer and GitHub account to implement and upload our work, the commit history does not individually reflect each member's participation.
