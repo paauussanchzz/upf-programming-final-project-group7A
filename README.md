@@ -8,7 +8,7 @@ Final Project for **Programming (21960)** — Universitat Pompeu Fabra (UPF).
 - **Pau Sánchez Llopis** (`paauussanchzz`)
 - **Blanca Santos i Trias** (`blancasaa`)
 - **Jana Saguer Amills**
-- **Bru Raga Derid**
+- **Bru Raga Derid** (`bruraga`)
 
 ## Repository Structure
 
