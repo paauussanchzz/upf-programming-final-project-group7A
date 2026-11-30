@@ -1,4 +1,3 @@
-
 # Airbnb Market Simulation & Real Data Analysis (Group 7A)
 
 Final Project for **Programming (21960)** — Universitat Pompeu Fabra (UPF).
@@ -53,9 +52,9 @@ The simulations use a fixed random seed (42) for reproducibility.
 
 ### Generated Figures
 
-- `graph1.png`: Final wealth distribution by host's original area.
-- `graph2_v0.png`: Evolution of active hosts under the original bidding rule.
-- `graph2_v1.png`: Evolution of active hosts under the modified bidding rule.
+- `reports/graph1.png`: Final wealth distribution by host's original area.
+- `reports/graph2_v0.png`: Evolution of active hosts under the original bidding rule.
+- `reports/graph2_v1.png`: Evolution of active hosts under the modified bidding rule.
 
 ## Part 2 — Real Data Analysis
 
@@ -68,13 +67,42 @@ Hosts are classified into two categories:
 
 Listings with missing or invalid prices and prices above €1,000 are excluded. Market concentration results therefore refer to the filtered dataset.
 
-The notebook generates `graph3.png`.
-
 ### Data Sources
 
-The notebook automatically downloads the following Inside Airbnb datasets (17 September 2026):
+The analysis uses the following Inside Airbnb datasets (17 September 2026):
 
 - [Barcelona listings](https://data.insideairbnb.com/spain/catalonia/barcelona/2026-09-17/data/listings.csv.gz)
 - [Madrid listings](https://data.insideairbnb.com/spain/comunidad-de-madrid/madrid/2026-09-17/data/listings.csv.gz)
 
+Download the datasets and save them in the `data/` directory using the following filenames:
+
+- `data/barcelona_listings.csv.gz`
+- `data/madrid_listings.csv.gz`
+
+Uncompressed `.csv` files with the same base names are also supported.
+
+The notebook uses the local datasets when available and automatically downloads any missing dataset.
+
+### Running the Notebook
+
+Activate the project environment and launch Jupyter Notebook from the root directory of the repository:
+
+```bash
+conda activate final_project
+jupyter notebook
+```
+
+If running without Conda, install Jupyter using `pip install notebook` before launching it.
+
+Open `notebooks/part2.ipynb` and run all cells.
+
 The notebook can also be executed using Google Colab.
+
+### Generated Figure
+
+- `reports/graph3.png`: Comparison of market concentration and median nightly prices by room type in Barcelona and Madrid.
+
+## Final Presentation
+
+The final presentation is available at `reports/presentation.pdf`.
+
