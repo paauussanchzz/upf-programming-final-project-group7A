@@ -106,3 +106,10 @@ The notebook can also be executed using Google Colab.
 
 The final presentation is available at `reports/presentation.pdf`.
 
+## Collaboration and Workflow
+
+The four group members worked collaboratively during in-person sessions at the university library, using a shared computer.
+
+All members participated in the development of the simulation, data analysis, interpretation of results, and preparation of the presentation.
+
+Since we used Pau's computer and GitHub account to implement and upload our work, the existing commit history primarily reflects a single GitHub account rather than the collaborative nature of the project.
