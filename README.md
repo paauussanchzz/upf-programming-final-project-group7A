@@ -26,7 +26,7 @@ Final Project for **Programming (21960)** — Universitat Pompeu Fabra (UPF).
 
 ```bash
 conda env create -f environment.yml
-conda activate final-project
+conda activate final_project
 pip install -e .
 python main.py
 ```
